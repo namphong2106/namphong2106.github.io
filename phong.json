@@ -367,8 +367,12 @@
      "d": "2026-11-28",
      "u": "https://lms.vinschool.edu.vn/courses/73563/modules/items/9310032",
      "sub": "Math",
-     "n": "30 phút · Xem slide ôn Unit 1–2, làm các câu hỏi",
+     "n": "30 phút · Xem slide rồi làm phiếu luyện kèm theo — ôn Unit 1–2, làm các câu hỏi",
      "f": [
+      {
+       "l": "✏️ Phiếu luyện Unit 1 & 2",
+       "u": "https://namphong2106.github.io/files/Phong-Math-Luyen-Unit-1-2.pdf"
+      },
       {
        "l": "Slide ôn Unit 1 & 2",
        "u": "https://namphong2106.github.io/files/Phong-Math-Review-Unit-1-2.pdf"
@@ -385,8 +389,12 @@
      "d": "2026-11-29",
      "u": "https://lms.vinschool.edu.vn/courses/73563/modules/items/9310041",
      "sub": "Math",
-     "n": "30 phút · Xem slide ôn Unit 3–4",
+     "n": "30 phút · Xem slide rồi làm phiếu luyện kèm theo — ôn Unit 3–4",
      "f": [
+      {
+       "l": "✏️ Phiếu luyện Unit 3 & 4",
+       "u": "https://namphong2106.github.io/files/Phong-Math-Luyen-Unit-3-4.pdf"
+      },
       {
        "l": "Slide ôn Unit 3 & 4",
        "u": "https://namphong2106.github.io/files/Phong-Math-Review-Unit-3-4.pdf"
@@ -403,8 +411,12 @@
      "d": "2026-11-30",
      "u": "https://lms.vinschool.edu.vn/courses/73563/modules/items/9310042",
      "sub": "Math",
-     "n": "30 phút · Xem slide ôn Unit 5–6",
+     "n": "30 phút · Xem slide rồi làm phiếu luyện kèm theo — ôn Unit 5–6",
      "f": [
+      {
+       "l": "✏️ Phiếu luyện Unit 5 & 6",
+       "u": "https://namphong2106.github.io/files/Phong-Math-Luyen-Unit-5-6.pdf"
+      },
       {
        "l": "Slide ôn Unit 5 & 6",
        "u": "https://namphong2106.github.io/files/Phong-Math-Review-Unit-5-6.pdf"
@@ -421,8 +433,12 @@
      "d": "2026-12-01",
      "u": "https://lms.vinschool.edu.vn/courses/73563/modules/items/9310043",
      "sub": "Math",
-     "n": "30 phút · Xem slide ôn Unit 7",
+     "n": "30 phút · Xem slide rồi làm phiếu luyện kèm theo — ôn Unit 7",
      "f": [
+      {
+       "l": "✏️ Phiếu luyện Unit 7",
+       "u": "https://namphong2106.github.io/files/Phong-Math-Luyen-Unit-7.pdf"
+      },
       {
        "l": "Slide ôn Unit 7",
        "u": "https://namphong2106.github.io/files/Phong-Math-Review-Unit-7.pdf"
@@ -434,12 +450,48 @@
      ]
     },
     {
+     "id": "phong-on-20261201-math-luyen-a",
+     "t": "Ôn Math: Phiếu luyện Unit 1 & 2 + Unit 3 & 4",
+     "d": "2026-12-01",
+     "u": "https://namphong2106.github.io/files/Phong-Math-Luyen-Unit-1-2.pdf",
+     "sub": "Math",
+     "n": "40 phút · 2 phiếu, mỗi phiếu 16 câu có chỗ viết đáp án; đáp án ở trang cuối",
+     "f": [
+      {
+       "l": "✏️ Phiếu luyện Unit 1 & 2 – số thập phân, nhân chia 10/100/1000, đối xứng",
+       "u": "https://namphong2106.github.io/files/Phong-Math-Luyen-Unit-1-2.pdf"
+      },
+      {
+       "l": "✏️ Phiếu luyện Unit 3 & 4 – dãy số, số đặc biệt, mode & median",
+       "u": "https://namphong2106.github.io/files/Phong-Math-Luyen-Unit-3-4.pdf"
+      }
+     ]
+    },
+    {
+     "id": "phong-on-20261202-math-luyen-b",
+     "t": "Ôn Math: Phiếu luyện Unit 5 & 6 + Unit 7",
+     "d": "2026-12-02",
+     "u": "https://namphong2106.github.io/files/Phong-Math-Luyen-Unit-5-6.pdf",
+     "sub": "Math",
+     "n": "40 phút · 2 phiếu; Unit 5&6 có câu so sánh hình nón – hình trụ, Unit 7 làm kỹ phân số của một lượng",
+     "f": [
+      {
+       "l": "✏️ Phiếu luyện Unit 5 & 6 – số âm, cộng trừ thập phân, hình 3D",
+       "u": "https://namphong2106.github.io/files/Phong-Math-Luyen-Unit-5-6.pdf"
+      },
+      {
+       "l": "✏️ Phiếu luyện Unit 7 – phân số, thập phân, phần trăm",
+       "u": "https://namphong2106.github.io/files/Phong-Math-Luyen-Unit-7.pdf"
+      }
+     ]
+    },
+    {
      "id": "phong-on-20261202-math-tong-on",
      "t": "Ôn Math: Tổng ôn trước thi ngày mai",
      "d": "2026-12-02",
      "u": "https://lms.vinschool.edu.vn/courses/73563/modules/items/9307726",
      "sub": "Math",
-     "n": "25 phút · Làm lại các câu sai trong tuần, xem lại 4 trục đối xứng của hình vuông",
+     "n": "25 phút · Làm lại các câu sai trong 4 phiếu luyện, xem lại 4 trục đối xứng của hình vuông",
      "f": [
       {
        "l": "Đề cương thi Maths",
@@ -448,6 +500,14 @@
       {
        "l": "Phiếu ôn tổng hợp Math Unit 2 + 6",
        "u": "https://namphong2106.github.io/files/Phong-Maths-Unit2-6-Phieu-on-tong-hop.pdf"
+      },
+      {
+       "l": "✏️ Phiếu luyện Unit 1 & 2",
+       "u": "https://namphong2106.github.io/files/Phong-Math-Luyen-Unit-1-2.pdf"
+      },
+      {
+       "l": "✏️ Phiếu luyện Unit 3 & 4",
+       "u": "https://namphong2106.github.io/files/Phong-Math-Luyen-Unit-3-4.pdf"
       }
      ]
     }
