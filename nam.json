@@ -36,22 +36,88 @@
    "week": "Đã làm 2 đề thi thử trên lớp (đề 1.1 không dùng máy tính, đề 2.2 được dùng) – cô Thảo đã trả bài để con tự soi chỗ yếu. Cô phát thêm 2 phiếu luyện tập (đề 1.2 và 2.1) và 1 phiếu ôn tập tổng hợp. Tuần tới có buổi phụ đạo hình học. Thi cuối kỳ thứ Năm 03/12, tiết 3–4.",
    "todo": [
     {
-     "id": "nam-lms-2834905",
-     "t": "[PHT CƠ BẢN] Bài 1.2: Dạng chuẩn",
+     "id": "nam-pht-ch5-5.1",
+     "t": "Phiếu học tập 5.1 – Tính góc",
      "d": "2026-12-07",
-     "u": "https://lms.vinschool.edu.vn/courses/88431/assignments/2834905",
+     "u": "https://lms.vinschool.edu.vn/courses/88431/files/12228779",
      "sub": "Toán",
-     "n": "Chưa làm · LMS chưa ghi hạn",
-     "f": []
+     "n": "Phiếu học tập chương 5 · tải trên LMS",
+     "f": [
+      {
+       "l": "PHT 5.1 Tính góc",
+       "u": "https://lms.vinschool.edu.vn/courses/88431/files/12228779"
+      }
+     ]
     },
     {
-     "id": "nam-lms-2834909",
-     "t": "[PHT] Bài 1.1: Số vô tỉ",
+     "id": "nam-pht-ch5-5.2",
+     "t": "Phiếu học tập 5.2 – Góc trong của đa giác",
      "d": "2026-12-07",
-     "u": "https://lms.vinschool.edu.vn/courses/88431/assignments/2834909",
+     "u": "https://lms.vinschool.edu.vn/courses/88431/files/12336460",
      "sub": "Toán",
-     "n": "Chưa làm · LMS chưa ghi hạn · 10 điểm",
-     "f": []
+     "n": "Phiếu học tập chương 5 · tải trên LMS",
+     "f": [
+      {
+       "l": "PHT 5.2 Góc trong của đa giác",
+       "u": "https://lms.vinschool.edu.vn/courses/88431/files/12336460"
+      }
+     ]
+    },
+    {
+     "id": "nam-pht-ch5-5.3",
+     "t": "Phiếu học tập 5.3 – Góc ngoài của đa giác",
+     "d": "2026-12-07",
+     "u": "https://lms.vinschool.edu.vn/courses/88431/files/12336480",
+     "sub": "Toán",
+     "n": "Phiếu học tập chương 5 · tải trên LMS",
+     "f": [
+      {
+       "l": "PHT 5.3 Góc ngoài của đa giác",
+       "u": "https://lms.vinschool.edu.vn/courses/88431/files/12336480"
+      }
+     ]
+    },
+    {
+     "id": "nam-pht-ch5-5.4",
+     "t": "Phiếu học tập 5.4 – Phép dựng hình",
+     "d": "2026-12-07",
+     "u": "https://lms.vinschool.edu.vn/courses/88431/files/12500069",
+     "sub": "Toán",
+     "n": "Phiếu học tập chương 5 · tải trên LMS",
+     "f": [
+      {
+       "l": "PHT 5.4 Phép dựng hình",
+       "u": "https://lms.vinschool.edu.vn/courses/88431/files/12500069"
+      }
+     ]
+    },
+    {
+     "id": "nam-pht-ch5-5.5",
+     "t": "Phiếu học tập 5.5 – Định lý Pythagoras",
+     "d": "2026-12-07",
+     "u": "https://lms.vinschool.edu.vn/courses/88431/modules/items/9385114",
+     "sub": "Toán",
+     "n": "Phiếu học tập chương 5 · tải trên LMS",
+     "f": [
+      {
+       "l": "PHT 5.5 Định lý Pythagoras",
+       "u": "https://lms.vinschool.edu.vn/courses/88431/files/12500102"
+      }
+     ]
+    },
+    {
+     "id": "nam-pht-hk1-chuong",
+     "t": "Phiếu học tập theo chương HK1 (gồm chương 5)",
+     "d": "2026-12-07",
+     "u": "https://lms.vinschool.edu.vn/courses/88431/modules/items/9385145",
+     "sub": "Toán",
+     "n": "Phiếu học tập chương 5 · tải trên LMS",
+     "f": [
+      {
+       "l": "Toán 8 PHT theo chương HK1",
+       "u": "https://lms.vinschool.edu.vn/courses/88431/files/12500127"
+      }
+     ]
     },
     {
      "id": "nam-lms-3194365",
