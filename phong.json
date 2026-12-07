@@ -101,7 +101,36 @@
    "key": "sci",
    "name": "Science",
    "week": "Thi thứ Tư 25/11: Paper 1 + Paper 2, mỗi bài 35 phút (Unit 1, Unit 3, Sound 2.1–2.3). Mang bút, bút chì, thước.",
-   "todo": [],
+   "todo": [
+    {
+     "id": "phong-sci-unit2-sound-revision",
+     "t": "Đề ôn Unit 2 Test – Sound (40 điểm, có đáp án)",
+     "d": "2026-12-07",
+     "u": "https://lms.vinschool.edu.vn/courses/73566/modules/items/7939949",
+     "sub": "Science",
+     "n": "Ôn Unit 2.1–2.3 · làm trước, xem đáp án cuối phiếu",
+     "f": [
+      {
+       "l": "Science Revision Test – Unit 2: Sound",
+       "u": "files/Phong-Science-Sound-Revision-Test.pdf"
+      }
+     ]
+    },
+    {
+     "id": "phong-sci-unit2-tong-hop",
+     "t": "Phiếu tổng hợp Unit 2 – Sound (có đáp án)",
+     "d": "2026-12-07",
+     "u": "https://lms.vinschool.edu.vn/courses/73566/modules/items/7939949",
+     "sub": "Science",
+     "n": "Tóm tắt 2.1–2.3 · 12 câu luyện tập",
+     "f": [
+      {
+       "l": "Science Review – Unit 2: Sound",
+       "u": "files/Phong-Science-Unit2-Phieu-on-tong-hop.pdf"
+      }
+     ]
+    }
+   ],
    "extra": [],
    "exams": [
     {
