@@ -34,7 +34,44 @@
    "key": "toan",
    "name": "Toán",
    "week": "Đã làm 2 đề thi thử trên lớp (đề 1.1 không dùng máy tính, đề 2.2 được dùng) – cô Thảo đã trả bài để con tự soi chỗ yếu. Cô phát thêm 2 phiếu luyện tập (đề 1.2 và 2.1) và 1 phiếu ôn tập tổng hợp. Tuần tới có buổi phụ đạo hình học. Thi cuối kỳ thứ Năm 03/12, tiết 3–4.",
-   "todo": [],
+   "todo": [
+    {
+     "id": "nam-lms-2834905",
+     "t": "[PHT CƠ BẢN] Bài 1.2: Dạng chuẩn",
+     "d": "2026-12-07",
+     "u": "https://lms.vinschool.edu.vn/courses/88431/assignments/2834905",
+     "sub": "Toán",
+     "n": "Chưa làm · LMS chưa ghi hạn",
+     "f": []
+    },
+    {
+     "id": "nam-lms-2834909",
+     "t": "[PHT] Bài 1.1: Số vô tỉ",
+     "d": "2026-12-07",
+     "u": "https://lms.vinschool.edu.vn/courses/88431/assignments/2834909",
+     "sub": "Toán",
+     "n": "Chưa làm · LMS chưa ghi hạn · 10 điểm",
+     "f": []
+    },
+    {
+     "id": "nam-lms-3194365",
+     "t": "[QUIZ] Bài 5.4. Dựng hình",
+     "d": "2026-12-07",
+     "u": "https://lms.vinschool.edu.vn/courses/88431/assignments/3194365",
+     "sub": "Toán",
+     "n": "Chưa làm · LMS chưa ghi hạn · 10 câu, 30 phút, 3 lượt, đạt 7 điểm",
+     "f": []
+    },
+    {
+     "id": "nam-lms-3194367",
+     "t": "[QUIZ] Bài 5.5. Định lý Py-ta-go",
+     "d": "2026-12-07",
+     "u": "https://lms.vinschool.edu.vn/courses/88431/assignments/3194367",
+     "sub": "Toán",
+     "n": "Chưa làm · LMS chưa ghi hạn · 30 phút/lượt, 3 lượt, đạt 7 điểm",
+     "f": []
+    }
+   ],
    "extra": [],
    "exams": [
     {
