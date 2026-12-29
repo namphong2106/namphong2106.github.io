@@ -1,303 +1,303 @@
 {
- "updated": "2026-12-29",
- "banner": {
-  "title": "Lịch kiểm tra cuối HK I – Khối 8",
-  "items": []
- },
- "subjects": [
-  {
-   "key": "toan",
-   "name": "Toán",
-   "week": "",
-   "todo": [],
-   "extra": [],
-   "exams": [],
-   "grades": []
+  "updated": "2026-12-29",
+  "banner": {
+    "title": "Lịch kiểm tra cuối HK I – Khối 8",
+    "items": []
   },
-  {
-   "key": "anh",
-   "name": "Tiếng Anh",
-   "week": "Mục tiêu: làm hết bài tiếng Anh còn thiếu trên LMS. Còn tổng 123 bài, mỗi tối mẹ đưa lên 20 bài để con làm cuốn chiếu, làm xong đợt này tối mai có đợt tiếp. Đợt hôm nay (20 bài): Ôn cuối HK1 8 bài, Unit 4 12 bài. Bài nào cũng bấm vào là mở thẳng chỗ làm trên LMS. Hai bài Luyện viết ở đầu danh sách giữ nguyên, mở trước mỗi lần viết để lấy đúng khung.",
-   "todo": [
+  "subjects": [
     {
-     "id": "nam-lv-anh-khung",
-     "t": "Luyện viết 3: khung 7 dạng bài viết tiếng Anh",
-     "d": null,
-     "u": "https://namphong2106.github.io/luyen-viet-anh-khung.html",
-     "sub": "Tiếng Anh",
-     "n": "Luyện viết · mở trước mỗi lần viết · có link tới đúng bài còn phải nộp",
-     "f": [
-      {
-       "l": "Structure of a proposal letter trên LMS",
-       "u": "https://lms.vinschool.edu.vn/courses/87505/discussion_topics/719509"
-      }
-     ]
+      "key": "toan",
+      "name": "Toán",
+      "week": "",
+      "todo": [],
+      "extra": [],
+      "exams": [],
+      "grades": []
     },
     {
-     "id": "nam-lv-anh-1",
-     "t": "Luyện viết 4: viết đoạn Reasons",
-     "d": null,
-     "u": "https://namphong2106.github.io/luyen-viet-anh-1.html",
-     "sub": "Tiếng Anh",
-     "n": "Luyện viết · làm sau bài Luyện viết 3 · một đoạn bốn câu, dùng từ nối đã học",
-     "f": [
-      {
-       "l": "Bài Conjunction trên LMS",
-       "u": "https://lms.vinschool.edu.vn/courses/87505/modules/items/8731040"
-      }
-     ]
+      "key": "anh",
+      "name": "Tiếng Anh",
+      "week": "Mục tiêu: làm hết bài tiếng Anh còn thiếu trên LMS. Còn tổng 123 bài, mỗi tối mẹ đưa lên 20 bài để con làm cuốn chiếu, làm xong đợt này tối mai có đợt tiếp. Đợt hôm nay (20 bài): Ôn cuối HK1 8 bài, Unit 4 12 bài. Bài nào cũng bấm vào là mở thẳng chỗ làm trên LMS. Hai bài Luyện viết ở đầu danh sách giữ nguyên, mở trước mỗi lần viết để lấy đúng khung.",
+      "todo": [
+        {
+          "id": "nam-lv-anh-khung",
+          "t": "Luyện viết 3: khung 7 dạng bài viết tiếng Anh",
+          "d": "2026-12-29",
+          "u": "https://namphong2106.github.io/luyen-viet-anh-khung.html",
+          "sub": "Tiếng Anh",
+          "n": "Luyện viết · mở trước mỗi lần viết · có link tới đúng bài còn phải nộp",
+          "f": [
+            {
+              "l": "Structure of a proposal letter trên LMS",
+              "u": "https://lms.vinschool.edu.vn/courses/87505/discussion_topics/719509"
+            }
+          ]
+        },
+        {
+          "id": "nam-lv-anh-1",
+          "t": "Luyện viết 4: viết đoạn Reasons",
+          "d": "2026-12-29",
+          "u": "https://namphong2106.github.io/luyen-viet-anh-1.html",
+          "sub": "Tiếng Anh",
+          "n": "Luyện viết · làm sau bài Luyện viết 3 · một đoạn bốn câu, dùng từ nối đã học",
+          "f": [
+            {
+              "l": "Bài Conjunction trên LMS",
+              "u": "https://lms.vinschool.edu.vn/courses/87505/modules/items/8731040"
+            }
+          ]
+        },
+        {
+          "id": "nam-anh-3193069",
+          "t": "Ôn cuối HK1 · Nghe – Listening practice 3",
+          "d": "2026-12-29",
+          "u": "https://lms.vinschool.edu.vn/courses/87505/assignments/3193069",
+          "sub": "Tiếng Anh",
+          "n": "Quiz · mở thẳng trên LMS · 5 điểm",
+          "f": [],
+          "x": 1
+        },
+        {
+          "id": "nam-anh-3193067",
+          "t": "Ôn cuối HK1 · Đọc – Reading practice 1",
+          "d": "2026-12-29",
+          "u": "https://lms.vinschool.edu.vn/courses/87505/assignments/3193067",
+          "sub": "Tiếng Anh",
+          "n": "Quiz · mở thẳng trên LMS · 6 điểm",
+          "f": [],
+          "x": 1
+        },
+        {
+          "id": "nam-anh-3193065",
+          "t": "Ôn cuối HK1 · Đọc – Reading practice 2",
+          "d": "2026-12-29",
+          "u": "https://lms.vinschool.edu.vn/courses/87505/assignments/3193065",
+          "sub": "Tiếng Anh",
+          "n": "Quiz · mở thẳng trên LMS · 6 điểm",
+          "f": [],
+          "x": 1
+        },
+        {
+          "id": "nam-anh-3193061",
+          "t": "Ôn cuối HK1 · Ngữ pháp – Readinfg practice 3",
+          "d": "2026-12-29",
+          "u": "https://lms.vinschool.edu.vn/courses/87505/assignments/3193061",
+          "sub": "Tiếng Anh",
+          "n": "Quiz · mở thẳng trên LMS · 6 điểm",
+          "f": [],
+          "x": 1
+        },
+        {
+          "id": "nam-anh-3193060",
+          "t": "Ôn cuối HK1 · Ngữ pháp – Use of English practice 2",
+          "d": "2026-12-29",
+          "u": "https://lms.vinschool.edu.vn/courses/87505/assignments/3193060",
+          "sub": "Tiếng Anh",
+          "n": "Quiz · mở thẳng trên LMS · 10 điểm",
+          "f": [],
+          "x": 1
+        },
+        {
+          "id": "nam-anh-3193058",
+          "t": "Ôn cuối HK1 · Ngữ pháp – Use of English practice 3",
+          "d": "2026-12-29",
+          "u": "https://lms.vinschool.edu.vn/courses/87505/assignments/3193058",
+          "sub": "Tiếng Anh",
+          "n": "Quiz · mở thẳng trên LMS · 10 điểm",
+          "f": [],
+          "x": 1
+        },
+        {
+          "id": "nam-anh-3193073",
+          "t": "Ôn cuối HK1 · Viết – Write a proposal letter",
+          "d": "2026-12-29",
+          "u": "https://lms.vinschool.edu.vn/courses/87505/assignments/3193073",
+          "sub": "Tiếng Anh",
+          "n": "Bài viết nộp · mở thẳng trên LMS · 10 điểm",
+          "f": [],
+          "x": 1
+        },
+        {
+          "id": "nam-anh-3193074",
+          "t": "Ôn cuối HK1 · Viết – Write an advertisement",
+          "d": "2026-12-29",
+          "u": "https://lms.vinschool.edu.vn/courses/87505/assignments/3193074",
+          "sub": "Tiếng Anh",
+          "n": "Bài viết nộp · mở thẳng trên LMS · 10 điểm",
+          "f": [],
+          "x": 1
+        },
+        {
+          "id": "nam-anh-3170281",
+          "t": "Unit 4 · Nghe – Listening practice 1",
+          "d": "2026-12-29",
+          "u": "https://lms.vinschool.edu.vn/courses/87505/assignments/3170281",
+          "sub": "Tiếng Anh",
+          "n": "Quiz · mở thẳng trên LMS · 6 điểm",
+          "f": [],
+          "x": 1
+        },
+        {
+          "id": "nam-anh-3170287",
+          "t": "Unit 4 · Nghe – Listening practice 2",
+          "d": "2026-12-29",
+          "u": "https://lms.vinschool.edu.vn/courses/87505/assignments/3170287",
+          "sub": "Tiếng Anh",
+          "n": "Quiz · mở thẳng trên LMS · 6 điểm",
+          "f": [],
+          "x": 1
+        },
+        {
+          "id": "nam-anh-3170290",
+          "t": "Unit 4 · Nghe – Listening practice 3: Listen for opinions",
+          "d": "2026-12-29",
+          "u": "https://lms.vinschool.edu.vn/courses/87505/assignments/3170290",
+          "sub": "Tiếng Anh",
+          "n": "Quiz · mở thẳng trên LMS · 5 điểm",
+          "f": [],
+          "x": 1
+        },
+        {
+          "id": "nam-anh-3170288",
+          "t": "Unit 4 · Nghe – Listening practice 4: Listen for opinions",
+          "d": "2026-12-29",
+          "u": "https://lms.vinschool.edu.vn/courses/87505/assignments/3170288",
+          "sub": "Tiếng Anh",
+          "n": "Quiz · mở thẳng trên LMS · 5 điểm",
+          "f": [],
+          "x": 1
+        },
+        {
+          "id": "nam-anh-3170289",
+          "t": "Unit 4 · Nghe – Listening practice 5: Deduce the meaning",
+          "d": "2026-12-29",
+          "u": "https://lms.vinschool.edu.vn/courses/87505/assignments/3170289",
+          "sub": "Tiếng Anh",
+          "n": "Quiz · mở thẳng trên LMS · 5 điểm",
+          "f": [],
+          "x": 1
+        },
+        {
+          "id": "nam-anh-3170283",
+          "t": "Unit 4 · Nghe – Listening practice 6: Deduce the meaning",
+          "d": "2026-12-29",
+          "u": "https://lms.vinschool.edu.vn/courses/87505/assignments/3170283",
+          "sub": "Tiếng Anh",
+          "n": "Quiz · mở thẳng trên LMS · 5 điểm",
+          "f": [],
+          "x": 1
+        },
+        {
+          "id": "nam-anh-3170280",
+          "t": "Unit 4 · Đọc – Reading practice 1",
+          "d": "2026-12-29",
+          "u": "https://lms.vinschool.edu.vn/courses/87505/assignments/3170280",
+          "sub": "Tiếng Anh",
+          "n": "Quiz · mở thẳng trên LMS · 6 điểm",
+          "f": [],
+          "x": 1
+        },
+        {
+          "id": "nam-anh-3170273",
+          "t": "Unit 4 · Đọc – Reading practice 2",
+          "d": "2026-12-29",
+          "u": "https://lms.vinschool.edu.vn/courses/87505/assignments/3170273",
+          "sub": "Tiếng Anh",
+          "n": "Quiz · mở thẳng trên LMS · 6 điểm",
+          "f": [],
+          "x": 1
+        },
+        {
+          "id": "nam-anh-3170271",
+          "t": "Unit 4 · Đọc – Reading practice 3: Deduce the meaning",
+          "d": "2026-12-29",
+          "u": "https://lms.vinschool.edu.vn/courses/87505/assignments/3170271",
+          "sub": "Tiếng Anh",
+          "n": "Quiz · mở thẳng trên LMS · 5 điểm",
+          "f": [],
+          "x": 1
+        },
+        {
+          "id": "nam-anh-3170278",
+          "t": "Unit 4 · Đọc – Reading practice 4: Deduce the meaning",
+          "d": "2026-12-29",
+          "u": "https://lms.vinschool.edu.vn/courses/87505/assignments/3170278",
+          "sub": "Tiếng Anh",
+          "n": "Quiz · mở thẳng trên LMS · 5 điểm",
+          "f": [],
+          "x": 1
+        },
+        {
+          "id": "nam-anh-3170272",
+          "t": "Unit 4 · Ngữ pháp – Use of English practice 1",
+          "d": "2026-12-29",
+          "u": "https://lms.vinschool.edu.vn/courses/87505/assignments/3170272",
+          "sub": "Tiếng Anh",
+          "n": "Quiz · mở thẳng trên LMS · 10 điểm",
+          "f": [],
+          "x": 1
+        },
+        {
+          "id": "nam-anh-3170274",
+          "t": "Unit 4 · Ngữ pháp – Use of English practice 2",
+          "d": "2026-12-29",
+          "u": "https://lms.vinschool.edu.vn/courses/87505/assignments/3170274",
+          "sub": "Tiếng Anh",
+          "n": "Quiz · mở thẳng trên LMS · 10 điểm",
+          "f": [],
+          "x": 1
+        }
+      ],
+      "extra": [],
+      "exams": [],
+      "grades": []
     },
     {
-     "id": "nam-anh-3193069",
-     "t": "Ôn cuối HK1 · Nghe – Listening practice 3",
-     "d": null,
-     "u": "https://lms.vinschool.edu.vn/courses/87505/assignments/3193069",
-     "sub": "Tiếng Anh",
-     "n": "Quiz · mở thẳng trên LMS · 5 điểm",
-     "f": [],
-     "x": 1
+      "key": "khtn",
+      "name": "KHTN",
+      "week": "",
+      "todo": [],
+      "extra": [],
+      "exams": [],
+      "grades": []
     },
     {
-     "id": "nam-anh-3193067",
-     "t": "Ôn cuối HK1 · Đọc – Reading practice 1",
-     "d": null,
-     "u": "https://lms.vinschool.edu.vn/courses/87505/assignments/3193067",
-     "sub": "Tiếng Anh",
-     "n": "Quiz · mở thẳng trên LMS · 6 điểm",
-     "f": [],
-     "x": 1
-    },
-    {
-     "id": "nam-anh-3193065",
-     "t": "Ôn cuối HK1 · Đọc – Reading practice 2",
-     "d": null,
-     "u": "https://lms.vinschool.edu.vn/courses/87505/assignments/3193065",
-     "sub": "Tiếng Anh",
-     "n": "Quiz · mở thẳng trên LMS · 6 điểm",
-     "f": [],
-     "x": 1
-    },
-    {
-     "id": "nam-anh-3193061",
-     "t": "Ôn cuối HK1 · Ngữ pháp – Readinfg practice 3",
-     "d": null,
-     "u": "https://lms.vinschool.edu.vn/courses/87505/assignments/3193061",
-     "sub": "Tiếng Anh",
-     "n": "Quiz · mở thẳng trên LMS · 6 điểm",
-     "f": [],
-     "x": 1
-    },
-    {
-     "id": "nam-anh-3193060",
-     "t": "Ôn cuối HK1 · Ngữ pháp – Use of English practice 2",
-     "d": null,
-     "u": "https://lms.vinschool.edu.vn/courses/87505/assignments/3193060",
-     "sub": "Tiếng Anh",
-     "n": "Quiz · mở thẳng trên LMS · 10 điểm",
-     "f": [],
-     "x": 1
-    },
-    {
-     "id": "nam-anh-3193058",
-     "t": "Ôn cuối HK1 · Ngữ pháp – Use of English practice 3",
-     "d": null,
-     "u": "https://lms.vinschool.edu.vn/courses/87505/assignments/3193058",
-     "sub": "Tiếng Anh",
-     "n": "Quiz · mở thẳng trên LMS · 10 điểm",
-     "f": [],
-     "x": 1
-    },
-    {
-     "id": "nam-anh-3193073",
-     "t": "Ôn cuối HK1 · Viết – Write a proposal letter",
-     "d": null,
-     "u": "https://lms.vinschool.edu.vn/courses/87505/assignments/3193073",
-     "sub": "Tiếng Anh",
-     "n": "Bài viết nộp · mở thẳng trên LMS · 10 điểm",
-     "f": [],
-     "x": 1
-    },
-    {
-     "id": "nam-anh-3193074",
-     "t": "Ôn cuối HK1 · Viết – Write an advertisement",
-     "d": null,
-     "u": "https://lms.vinschool.edu.vn/courses/87505/assignments/3193074",
-     "sub": "Tiếng Anh",
-     "n": "Bài viết nộp · mở thẳng trên LMS · 10 điểm",
-     "f": [],
-     "x": 1
-    },
-    {
-     "id": "nam-anh-3170281",
-     "t": "Unit 4 · Nghe – Listening practice 1",
-     "d": null,
-     "u": "https://lms.vinschool.edu.vn/courses/87505/assignments/3170281",
-     "sub": "Tiếng Anh",
-     "n": "Quiz · mở thẳng trên LMS · 6 điểm",
-     "f": [],
-     "x": 1
-    },
-    {
-     "id": "nam-anh-3170287",
-     "t": "Unit 4 · Nghe – Listening practice 2",
-     "d": null,
-     "u": "https://lms.vinschool.edu.vn/courses/87505/assignments/3170287",
-     "sub": "Tiếng Anh",
-     "n": "Quiz · mở thẳng trên LMS · 6 điểm",
-     "f": [],
-     "x": 1
-    },
-    {
-     "id": "nam-anh-3170290",
-     "t": "Unit 4 · Nghe – Listening practice 3: Listen for opinions",
-     "d": null,
-     "u": "https://lms.vinschool.edu.vn/courses/87505/assignments/3170290",
-     "sub": "Tiếng Anh",
-     "n": "Quiz · mở thẳng trên LMS · 5 điểm",
-     "f": [],
-     "x": 1
-    },
-    {
-     "id": "nam-anh-3170288",
-     "t": "Unit 4 · Nghe – Listening practice 4: Listen for opinions",
-     "d": null,
-     "u": "https://lms.vinschool.edu.vn/courses/87505/assignments/3170288",
-     "sub": "Tiếng Anh",
-     "n": "Quiz · mở thẳng trên LMS · 5 điểm",
-     "f": [],
-     "x": 1
-    },
-    {
-     "id": "nam-anh-3170289",
-     "t": "Unit 4 · Nghe – Listening practice 5: Deduce the meaning",
-     "d": null,
-     "u": "https://lms.vinschool.edu.vn/courses/87505/assignments/3170289",
-     "sub": "Tiếng Anh",
-     "n": "Quiz · mở thẳng trên LMS · 5 điểm",
-     "f": [],
-     "x": 1
-    },
-    {
-     "id": "nam-anh-3170283",
-     "t": "Unit 4 · Nghe – Listening practice 6: Deduce the meaning",
-     "d": null,
-     "u": "https://lms.vinschool.edu.vn/courses/87505/assignments/3170283",
-     "sub": "Tiếng Anh",
-     "n": "Quiz · mở thẳng trên LMS · 5 điểm",
-     "f": [],
-     "x": 1
-    },
-    {
-     "id": "nam-anh-3170280",
-     "t": "Unit 4 · Đọc – Reading practice 1",
-     "d": null,
-     "u": "https://lms.vinschool.edu.vn/courses/87505/assignments/3170280",
-     "sub": "Tiếng Anh",
-     "n": "Quiz · mở thẳng trên LMS · 6 điểm",
-     "f": [],
-     "x": 1
-    },
-    {
-     "id": "nam-anh-3170273",
-     "t": "Unit 4 · Đọc – Reading practice 2",
-     "d": null,
-     "u": "https://lms.vinschool.edu.vn/courses/87505/assignments/3170273",
-     "sub": "Tiếng Anh",
-     "n": "Quiz · mở thẳng trên LMS · 6 điểm",
-     "f": [],
-     "x": 1
-    },
-    {
-     "id": "nam-anh-3170271",
-     "t": "Unit 4 · Đọc – Reading practice 3: Deduce the meaning",
-     "d": null,
-     "u": "https://lms.vinschool.edu.vn/courses/87505/assignments/3170271",
-     "sub": "Tiếng Anh",
-     "n": "Quiz · mở thẳng trên LMS · 5 điểm",
-     "f": [],
-     "x": 1
-    },
-    {
-     "id": "nam-anh-3170278",
-     "t": "Unit 4 · Đọc – Reading practice 4: Deduce the meaning",
-     "d": null,
-     "u": "https://lms.vinschool.edu.vn/courses/87505/assignments/3170278",
-     "sub": "Tiếng Anh",
-     "n": "Quiz · mở thẳng trên LMS · 5 điểm",
-     "f": [],
-     "x": 1
-    },
-    {
-     "id": "nam-anh-3170272",
-     "t": "Unit 4 · Ngữ pháp – Use of English practice 1",
-     "d": null,
-     "u": "https://lms.vinschool.edu.vn/courses/87505/assignments/3170272",
-     "sub": "Tiếng Anh",
-     "n": "Quiz · mở thẳng trên LMS · 10 điểm",
-     "f": [],
-     "x": 1
-    },
-    {
-     "id": "nam-anh-3170274",
-     "t": "Unit 4 · Ngữ pháp – Use of English practice 2",
-     "d": null,
-     "u": "https://lms.vinschool.edu.vn/courses/87505/assignments/3170274",
-     "sub": "Tiếng Anh",
-     "n": "Quiz · mở thẳng trên LMS · 10 điểm",
-     "f": [],
-     "x": 1
+      "key": "khac",
+      "name": "Môn khác",
+      "week": "Hai bài Luyện viết Ngữ văn theo khung tuần 18 của cô, chữa chỗ sắp ý chưa logic. Làm Luyện viết 1 trước để nhìn ra bộ khung, rồi Luyện viết 2 lập dàn ý, sau đó mới viết bài nghị luận về lối sống ảo nộp trên LMS. Ý chuẩn bị ở đây dùng được luôn cho tiết tranh luận tuần 19 (4–8/1).",
+      "todo": [
+        {
+          "id": "nam-lv-van-1",
+          "t": "Luyện viết 1: tách khung một bài nghị luận",
+          "d": "2026-12-29",
+          "u": "https://namphong2106.github.io/luyen-viet-van-1.html",
+          "sub": "Ngữ văn",
+          "n": "Luyện viết · phiếu học tập tuần 18 của cô · đọc bài mẫu SGK tr.114–115 rồi điền khung",
+          "f": [
+            {
+              "l": "HDTH tuần 18 trên LMS",
+              "u": "https://lms.vinschool.edu.vn/courses/88863/modules/items/9481576"
+            }
+          ]
+        },
+        {
+          "id": "nam-lv-van-2",
+          "t": "Luyện viết 2: dàn ý bài nghị luận về lối sống ảo",
+          "d": "2026-12-29",
+          "u": "https://namphong2106.github.io/luyen-viet-van-2.html",
+          "sub": "Ngữ văn",
+          "n": "Luyện viết · lập dàn ý trước rồi mới viết bài nộp · ý dùng được cho cả tiết tranh luận tuần 19",
+          "f": [
+            {
+              "l": "Nộp bài văn nghị luận trên LMS",
+              "u": "https://lms.vinschool.edu.vn/courses/88863/assignments/3215349"
+            }
+          ]
+        }
+      ],
+      "extra": [],
+      "exams": [],
+      "grades": []
     }
-   ],
-   "extra": [],
-   "exams": [],
-   "grades": []
-  },
-  {
-   "key": "khtn",
-   "name": "KHTN",
-   "week": "",
-   "todo": [],
-   "extra": [],
-   "exams": [],
-   "grades": []
-  },
-  {
-   "key": "khac",
-   "name": "Môn khác",
-   "week": "Hai bài Luyện viết Ngữ văn theo khung tuần 18 của cô, chữa chỗ sắp ý chưa logic. Làm Luyện viết 1 trước để nhìn ra bộ khung, rồi Luyện viết 2 lập dàn ý, sau đó mới viết bài nghị luận về lối sống ảo nộp trên LMS. Ý chuẩn bị ở đây dùng được luôn cho tiết tranh luận tuần 19 (4–8/1).",
-   "todo": [
-    {
-     "id": "nam-lv-van-1",
-     "t": "Luyện viết 1: tách khung một bài nghị luận",
-     "d": null,
-     "u": "https://namphong2106.github.io/luyen-viet-van-1.html",
-     "sub": "Ngữ văn",
-     "n": "Luyện viết · phiếu học tập tuần 18 của cô · đọc bài mẫu SGK tr.114–115 rồi điền khung",
-     "f": [
-      {
-       "l": "HDTH tuần 18 trên LMS",
-       "u": "https://lms.vinschool.edu.vn/courses/88863/modules/items/9481576"
-      }
-     ]
-    },
-    {
-     "id": "nam-lv-van-2",
-     "t": "Luyện viết 2: dàn ý bài nghị luận về lối sống ảo",
-     "d": null,
-     "u": "https://namphong2106.github.io/luyen-viet-van-2.html",
-     "sub": "Ngữ văn",
-     "n": "Luyện viết · lập dàn ý trước rồi mới viết bài nộp · ý dùng được cho cả tiết tranh luận tuần 19",
-     "f": [
-      {
-       "l": "Nộp bài văn nghị luận trên LMS",
-       "u": "https://lms.vinschool.edu.vn/courses/88863/assignments/3215349"
-      }
-     ]
-    }
-   ],
-   "extra": [],
-   "exams": [],
-   "grades": []
-  }
- ]
+  ]
 }
