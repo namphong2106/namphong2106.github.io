@@ -185,37 +185,8 @@
   {
    "key": "anh",
    "name": "Tiếng Anh",
-   "week": "LMS tiếng Anh chưa có bài mới sau tuần 14 (16–20/11), nên tháng này không có bài bắt buộc. Điểm luyện ngữ pháp tháng 12 tốt: Tenses 16/18, Second Conditional 34/36, Relative Clause 10/11; riêng bài Đọc 4/8. Phần viết là chỗ yếu nhất: bài văn cả tiếng Việt lẫn tiếng Anh đều bị mất điểm vì các ý sắp chưa logic, nên đã thêm 2 bài Luyện viết bám khung Writing của Unit 3 và Unit 4 trên LMS. Hai bài này không đặt hạn, mẹ xếp lịch cho con làm.",
-   "todo": [
-    {
-     "id": "nam-lv-anh-1",
-     "t": "Luyện viết 3: outline a proposal letter",
-     "d": null,
-     "u": "https://namphong2106.github.io/luyen-viet-anh-1.html",
-     "sub": "Tiếng Anh",
-     "n": "Luyện viết · khung thư đề xuất Unit 3 · lập outline, chưa viết thành thư",
-     "f": [
-      {
-       "l": "Structure of a proposal letter trên LMS",
-       "u": "https://lms.vinschool.edu.vn/courses/87505/discussion_topics/719509"
-      }
-     ]
-    },
-    {
-     "id": "nam-lv-anh-2",
-     "t": "Luyện viết 4: viết đoạn Reasons",
-     "d": null,
-     "u": "https://namphong2106.github.io/luyen-viet-anh-2.html",
-     "sub": "Tiếng Anh",
-     "n": "Luyện viết · làm sau bài Luyện viết 3 · một đoạn bốn câu, dùng liên từ đã học",
-     "f": [
-      {
-       "l": "Bài Conjunction trên LMS",
-       "u": "https://lms.vinschool.edu.vn/courses/87505/modules/items/8731040"
-      }
-     ]
-    }
-   ],
+   "week": "LMS tiếng Anh chưa có bài mới sau tuần 14 (16–20/11), nên tháng này không có bài bắt buộc. Điểm luyện ngữ pháp tháng 12 tốt: Tenses 16/18, Second Conditional 34/36, Relative Clause 10/11; riêng bài Đọc 4/8, nên luyện thêm phần Đọc.",
+   "todo": [],
    "extra": [],
    "exams": [
     {
@@ -439,7 +410,7 @@
   {
    "key": "khac",
    "name": "Môn khác",
-   "week": "Tuần 4–8/1: chuẩn bị Lịch sử Bài 11 và Ngữ văn tuần 19 (quiz, báo cáo sản phẩm đọc chương 7). Còn nợ: bài văn nghị luận về lối sống ảo, phiếu Ngữ văn tuần 17, 2 bài Địa lí Bài 5 và quiz Dân tộc Khmer (quá hạn 13/11). Bài luận Lịch sử đã nộp và được 7,1/10. Thêm 2 bài Luyện viết Ngữ văn theo khung tuần 18 của cô, để chữa chỗ sắp ý chưa logic; làm bài Luyện viết 2 trước rồi mới viết bài nghị luận lối sống ảo còn nợ.",
+   "week": "Tuần 4–8/1: chuẩn bị Lịch sử Bài 11 và Ngữ văn tuần 19 (quiz, báo cáo sản phẩm đọc chương 7). Còn nợ: bài văn nghị luận về lối sống ảo, phiếu Ngữ văn tuần 17, 2 bài Địa lí Bài 5 và quiz Dân tộc Khmer (quá hạn 13/11). Bài luận Lịch sử đã nộp và được 7,1/10.",
    "todo": [
     {
      "id": "nam-ls-bai-11",
@@ -525,34 +496,6 @@
      "u": null,
      "sub": "Phụ huynh",
      "n": "Thông báo trên VinschoolOne ngày 13/11 (mục Thông báo). Phụ huynh tự trả lời trong app."
-    },
-    {
-     "id": "nam-lv-van-1",
-     "t": "Luyện viết 1: tách khung một bài nghị luận",
-     "d": null,
-     "u": "https://namphong2106.github.io/luyen-viet-van-1.html",
-     "sub": "Ngữ văn",
-     "n": "Luyện viết · phiếu học tập tuần 18 của cô · đọc bài mẫu SGK tr.114–115 rồi điền khung",
-     "f": [
-      {
-       "l": "HDTH tuần 18 trên LMS",
-       "u": "https://lms.vinschool.edu.vn/courses/88863/modules/items/9481576"
-      }
-     ]
-    },
-    {
-     "id": "nam-lv-van-2",
-     "t": "Luyện viết 2: dàn ý bài nghị luận về lối sống ảo",
-     "d": null,
-     "u": "https://namphong2106.github.io/luyen-viet-van-2.html",
-     "sub": "Ngữ văn",
-     "n": "Luyện viết · lập dàn ý trước, rồi mới viết bài nộp trên LMS",
-     "f": [
-      {
-       "l": "Nộp bài văn nghị luận trên LMS",
-       "u": "https://lms.vinschool.edu.vn/courses/88863/assignments/3215349"
-      }
-     ]
     }
    ],
    "extra": [
