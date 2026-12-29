@@ -8,51 +8,25 @@
     {
       "key": "esl",
       "name": "ESL",
-      "week": "Đã thi viết ESL thứ Sáu 27/11 và thi nói xong. Điểm Unit 3 được 7/10 – thấp hơn Unit 2 (7,9/10). Cô dặn: ôn từ vựng trong câu hỏi và tập tìm đúng đoạn văn chứa câu trả lời khi làm bài Đọc; nghe các đoạn ngắn có mục đích rõ; viết theo dàn ý đã hướng dẫn.",
+      "week": "",
       "todo": [],
       "extra": [],
       "exams": [],
-      "grades": [
-        {
-          "t": "Unit 3",
-          "s": 30,
-          "m": 43,
-          "d": "2026-11-01",
-          "sub": "CIE ESL",
-          "n": "Điểm thang 10: 7,0/10 · VS One. Cô: nền tảng ngôn ngữ đang phát triển; cần ôn từ vựng câu hỏi và cách định vị đoạn văn."
-        }
-      ]
+      "grades": []
     },
     {
       "key": "math",
       "name": "Math",
-      "week": "Thi cuối kỳ thứ Năm 03/12 (2 bài, Units 1–7). Hai bài gần nhất đều 9,2/10 – Toán đang rất tốt. Cô lưu ý ôn lại 4 trục đối xứng của hình vuông (kể cả đường chéo) và phân biệt hình nón – hình trụ.",
+      "week": "",
       "todo": [],
       "extra": [],
       "exams": [],
-      "grades": [
-        {
-          "t": "Unit 2 2D Shapes & Unit 6 Nets",
-          "s": 22,
-          "m": 24,
-          "d": "2026-11-12",
-          "sub": "CIE Maths",
-          "n": "Điểm thang 10: 9,2/10 · VS One. Cô: kết quả tốt; cần ôn lại 4 trục đối xứng của hình vuông kể cả đường chéo, và so sánh hình nón với hình trụ."
-        },
-        {
-          "t": "Unit 3 Numbers & Unit 7 Fractions",
-          "s": 33,
-          "m": 36,
-          "d": "2026-11-02",
-          "sub": "CIE Maths",
-          "n": "Điểm thang 10: 9,2/10 · VS One. Cô: kết quả tốt và tiến bộ rõ; nên ôn đều phân số của một lượng."
-        }
-      ]
+      "grades": []
     },
     {
       "key": "sci",
       "name": "Science",
-      "week": "Thi thứ Tư 25/11: Paper 1 + Paper 2, mỗi bài 35 phút (Unit 1, Unit 3, Sound 2.1–2.3). Mang bút, bút chì, thước.",
+      "week": "",
       "todo": [],
       "extra": [],
       "exams": [],
@@ -61,7 +35,7 @@
     {
       "key": "van",
       "name": "Ngữ văn",
-      "week": "Tiếng Việt: Chương 4 – Niềm vui sáng tạo. Lịch thi cuối kỳ chưa có.",
+      "week": "",
       "todo": [],
       "extra": [],
       "exams": [],
@@ -70,20 +44,11 @@
     {
       "key": "khac",
       "name": "Môn khác",
-      "week": "Điểm LS&ĐL đang thấp nhất (2 quiz đều dưới trung bình). Còn 2 quiz tự học môn Việt Nam học chưa làm – quiz vẫn mở, làm xong là điểm môn lên ngay. Bài Mĩ thuật \"Thực hành\" là bài làm tại lớp, thang 0 điểm, không tính thiếu bài.",
+      "week": "",
       "todo": [],
       "extra": [],
       "exams": [],
-      "grades": [
-        {
-          "t": "Quiz Thiên nhiên Trung du và miền núi Bắc Bộ",
-          "s": 5.7,
-          "m": 10,
-          "d": "2026-11-21",
-          "sub": "LS&ĐL",
-          "n": "LMS. Quiz trước đó (Đền Hùng) được 4,7/10 – môn này cần ưu tiên ôn."
-        }
-      ]
+      "grades": []
     }
   ]
 }
