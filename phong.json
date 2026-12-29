@@ -11,22 +11,7 @@
       "week": "Đã thi viết ESL thứ Sáu 27/11 và thi nói xong. Điểm Unit 3 được 7/10 – thấp hơn Unit 2 (7,9/10). Cô dặn: ôn từ vựng trong câu hỏi và tập tìm đúng đoạn văn chứa câu trả lời khi làm bài Đọc; nghe các đoạn ngắn có mục đích rõ; viết theo dàn ý đã hướng dẫn.",
       "todo": [],
       "extra": [],
-      "exams": [
-        {
-          "id": "exam-phong-esl-eos1-speaking",
-          "t": "ESL – Speaking (thi nói trong khoảng 16–27/11)",
-          "d": "2026-11-27",
-          "n": "Thi nói trong khoảng 16–27/11, ngày cụ thể do thầy xếp. Nói rõ ràng, hỏi và trả lời câu hỏi, chia sẻ ý kiến.",
-          "sub": "ESL"
-        },
-        {
-          "id": "exam-phong-esl-eos1-written",
-          "t": "ESL – End of Semester 1 (bài viết)",
-          "d": "2026-11-27",
-          "n": "Thứ Sáu 27/11. Listening 25 phút (12–15 câu); Reading + Use of English 35 phút; Writing 35 phút (2 bài). Ngữ pháp: hiện tại đơn, quá khứ đơn, hiện tại tiếp diễn; modal verbs; tính từ và trật tự tính từ; so sánh hơn/nhất của tính từ và trạng từ; quantifiers; đại từ bất định; mệnh đề quan hệ; giới từ.",
-          "sub": "ESL"
-        }
-      ],
+      "exams": [],
       "grades": [
         {
           "t": "Unit 3",
@@ -44,15 +29,7 @@
       "week": "Thi cuối kỳ thứ Năm 03/12 (2 bài, Units 1–7). Hai bài gần nhất đều 9,2/10 – Toán đang rất tốt. Cô lưu ý ôn lại 4 trục đối xứng của hình vuông (kể cả đường chéo) và phân biệt hình nón – hình trụ.",
       "todo": [],
       "extra": [],
-      "exams": [
-        {
-          "id": "exam-phong-math-eos1",
-          "t": "Maths – End of Semester 1 (Paper 1 + Paper 2)",
-          "d": "2026-12-03",
-          "n": "Thứ Năm 03/12. Units 1–7: số thập phân, nhân chia 10/100/1000, số âm, dãy số, số chính phương, tam giác số, số nguyên tố/hợp số; phân số – thập phân – phần trăm; tam giác và đối xứng, phép đối xứng, hình 3D và hình khai triển của hình lập phương; mode và median. Thời lượng và số câu trường sẽ xác nhận sau.",
-          "sub": "Math"
-        }
-      ],
+      "exams": [],
       "grades": [
         {
           "t": "Unit 2 2D Shapes & Unit 6 Nets",
@@ -76,46 +53,9 @@
       "key": "sci",
       "name": "Science",
       "week": "Thi thứ Tư 25/11: Paper 1 + Paper 2, mỗi bài 35 phút (Unit 1, Unit 3, Sound 2.1–2.3). Mang bút, bút chì, thước.",
-      "todo": [
-        {
-          "id": "phong-sci-unit2-sound-revision",
-          "t": "Đề ôn Unit 2 Test – Sound (40 điểm, có đáp án)",
-          "d": "2026-12-07",
-          "u": "https://lms.vinschool.edu.vn/courses/73566/modules/items/7939949",
-          "sub": "Science",
-          "n": "Ôn Unit 2.1–2.3 · làm trước, xem đáp án cuối phiếu",
-          "f": [
-            {
-              "l": "Science Revision Test – Unit 2: Sound",
-              "u": "files/Phong-Science-Sound-Revision-Test.pdf"
-            }
-          ]
-        },
-        {
-          "id": "phong-sci-unit2-tong-hop",
-          "t": "Phiếu tổng hợp Unit 2 – Sound (có đáp án)",
-          "d": "2026-12-07",
-          "u": "https://lms.vinschool.edu.vn/courses/73566/modules/items/7939949",
-          "sub": "Science",
-          "n": "Tóm tắt 2.1–2.3 · 12 câu luyện tập",
-          "f": [
-            {
-              "l": "Science Review – Unit 2: Sound",
-              "u": "files/Phong-Science-Unit2-Phieu-on-tong-hop.pdf"
-            }
-          ]
-        }
-      ],
+      "todo": [],
       "extra": [],
-      "exams": [
-        {
-          "id": "exam-phong-science-eos1",
-          "t": "Science – End of Semester 1 (Paper 1 + Paper 2)",
-          "d": "2026-11-25",
-          "n": "Thứ Tư 25/11. Paper 1: 35 phút, Paper 2: 35 phút. Phạm vi: Unit 1 (cây có hoa, thụ phấn, hạt, nảy mầm), Unit 3 (vật liệu, nước, bay hơi – ngưng tụ, dung dịch, khí quyển, vòng tuần hoàn nước), Unit 2.1–2.3 (âm thanh). Kỹ năng thí nghiệm công bằng, biến số. Mang bút, bút chì, thước.",
-          "sub": "Science"
-        }
-      ],
+      "exams": [],
       "grades": []
     },
     {
@@ -131,32 +71,9 @@
       "key": "khac",
       "name": "Môn khác",
       "week": "Điểm LS&ĐL đang thấp nhất (2 quiz đều dưới trung bình). Còn 2 quiz tự học môn Việt Nam học chưa làm – quiz vẫn mở, làm xong là điểm môn lên ngay. Bài Mĩ thuật \"Thực hành\" là bài làm tại lớp, thang 0 điểm, không tính thiếu bài.",
-      "todo": [
-        {
-          "id": "phong-lsdl-tong-hop-kien-thuc",
-          "t": "Tài liệu đọc: Tổng hợp kiến thức trọng tâm LS&ĐL 4 – Học kì 1",
-          "d": null,
-          "u": "https://lms.vinschool.edu.vn/courses/73707/files/12318449",
-          "sub": "LS&ĐL",
-          "f": [
-            {
-              "l": "Tổng hợp kiến thức LS&ĐL HK1",
-              "u": "https://lms.vinschool.edu.vn/courses/73707/files/12318449"
-            }
-          ]
-        }
-      ],
+      "todo": [],
       "extra": [],
-      "exams": [
-        {
-          "id": "exam-phong-lsdl-cuoi-hki",
-          "t": "LS&ĐL – Kiểm tra cuối học kì I",
-          "d": null,
-          "n": "35 phút, làm tại lớp. Phạm vi từ bài 1.1 đến hết bài 4.2: Địa phương em (TP.HCM), Trung du và miền núi phía Bắc, Đồng bằng Bắc Bộ. Kĩ năng: đọc bản đồ, lược đồ, bảng số liệu; giải thích mối liên hệ tự nhiên – đời sống; đề xuất việc làm bảo vệ môi trường, di tích. Ngày thi chưa công bố.",
-          "sub": "LS&ĐL",
-          "x": 1
-        }
-      ],
+      "exams": [],
       "grades": [
         {
           "t": "Quiz Thiên nhiên Trung du và miền núi Bắc Bộ",
