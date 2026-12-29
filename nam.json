@@ -1,44 +1,41 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-12-29",
  "banner": {
   "title": "Lịch kiểm tra cuối HK I – Khối 8",
-  "items": [
-   {
-    "d": "2026-11-23",
-    "sub": "Tiếng Anh",
-    "time": "Thứ Hai 23/11 · tiết 1–3 (8:00–10:40)",
-    "k": "anh"
-   },
-   {
-    "d": "2026-12-01",
-    "sub": "Ngữ Văn",
-    "time": "Thứ Ba 01/12 · tiết 3–4 (9:55–11:30)",
-    "k": "khac"
-   },
-   {
-    "d": "2026-12-03",
-    "sub": "Toán",
-    "time": "Thứ Năm 03/12 · tiết 3–4 (9:55–11:30)",
-    "k": "toan"
-   },
-   {
-    "d": "2026-12-04",
-    "sub": "Khoa học",
-    "time": "Thứ Sáu 04/12 · tiết 3–4 (9:55–11:30)",
-    "k": "khtn"
-   }
-  ]
+  "items": []
  },
  "subjects": [
   {
    "key": "toan",
    "name": "Toán",
-   "week": "Đã làm 2 đề thi thử trên lớp (đề 1.1 không dùng máy tính, đề 2.2 được dùng) – cô Thảo đã trả bài để con tự soi chỗ yếu. Cô phát thêm 2 phiếu luyện tập (đề 1.2 và 2.1) và 1 phiếu ôn tập tổng hợp. Tuần tới có buổi phụ đạo hình học. Thi cuối kỳ thứ Năm 03/12, tiết 3–4.",
+   "week": "Đã thi cuối kỳ 03/12; LMS chưa có điểm thi. Các quiz làm lại cuối tháng 11 đều tốt: 5.1 được 8,5; 5.2 và 5.3 được 10; 4.3 được 9. Còn 2 quiz chưa làm là 5.4 Dựng hình và 5.5 Định lý Py-ta-go. LMS chưa có bài mới cho tuần 4–8/1.",
    "todo": [
+    {
+     "id": "nam-lms-3194365",
+     "t": "[QUIZ] Bài 5.4. Dựng hình",
+     "d": null,
+     "u": "https://lms.vinschool.edu.vn/courses/88431/assignments/3194365",
+     "sub": "Toán",
+     "n": "Chưa làm · LMS chưa ghi hạn · 10 câu, 30 phút, 3 lượt, đạt 7 điểm",
+     "f": [],
+     "x": 1
+    },
+    {
+     "id": "nam-lms-3194367",
+     "t": "[QUIZ] Bài 5.5. Định lý Py-ta-go",
+     "d": null,
+     "u": "https://lms.vinschool.edu.vn/courses/88431/assignments/3194367",
+     "sub": "Toán",
+     "n": "Chưa làm · LMS chưa ghi hạn · 30 phút/lượt, 3 lượt, đạt 7 điểm",
+     "f": [],
+     "x": 1
+    }
+   ],
+   "extra": [
     {
      "id": "nam-pht-ch5-5.1",
      "t": "Phiếu học tập 5.1 – Tính góc",
-     "d": "2026-12-07",
+     "d": null,
      "u": "https://lms.vinschool.edu.vn/courses/88431/files/12228779",
      "sub": "Toán",
      "n": "Phiếu học tập chương 5 · tải trên LMS",
@@ -52,7 +49,7 @@
     {
      "id": "nam-pht-ch5-5.2",
      "t": "Phiếu học tập 5.2 – Góc trong của đa giác",
-     "d": "2026-12-07",
+     "d": null,
      "u": "https://lms.vinschool.edu.vn/courses/88431/files/12336460",
      "sub": "Toán",
      "n": "Phiếu học tập chương 5 · tải trên LMS",
@@ -66,7 +63,7 @@
     {
      "id": "nam-pht-ch5-5.3",
      "t": "Phiếu học tập 5.3 – Góc ngoài của đa giác",
-     "d": "2026-12-07",
+     "d": null,
      "u": "https://lms.vinschool.edu.vn/courses/88431/files/12336480",
      "sub": "Toán",
      "n": "Phiếu học tập chương 5 · tải trên LMS",
@@ -80,7 +77,7 @@
     {
      "id": "nam-pht-ch5-5.4",
      "t": "Phiếu học tập 5.4 – Phép dựng hình",
-     "d": "2026-12-07",
+     "d": null,
      "u": "https://lms.vinschool.edu.vn/courses/88431/files/12500069",
      "sub": "Toán",
      "n": "Phiếu học tập chương 5 · tải trên LMS",
@@ -94,7 +91,7 @@
     {
      "id": "nam-pht-ch5-5.5",
      "t": "Phiếu học tập 5.5 – Định lý Pythagoras",
-     "d": "2026-12-07",
+     "d": null,
      "u": "https://lms.vinschool.edu.vn/courses/88431/modules/items/9385114",
      "sub": "Toán",
      "n": "Phiếu học tập chương 5 · tải trên LMS",
@@ -108,7 +105,7 @@
     {
      "id": "nam-pht-hk1-chuong",
      "t": "Phiếu học tập theo chương HK1 (gồm chương 5)",
-     "d": "2026-12-07",
+     "d": null,
      "u": "https://lms.vinschool.edu.vn/courses/88431/modules/items/9385145",
      "sub": "Toán",
      "n": "Phiếu học tập chương 5 · tải trên LMS",
@@ -118,27 +115,8 @@
        "u": "https://lms.vinschool.edu.vn/courses/88431/files/12500127"
       }
      ]
-    },
-    {
-     "id": "nam-lms-3194365",
-     "t": "[QUIZ] Bài 5.4. Dựng hình",
-     "d": "2026-12-07",
-     "u": "https://lms.vinschool.edu.vn/courses/88431/assignments/3194365",
-     "sub": "Toán",
-     "n": "Chưa làm · LMS chưa ghi hạn · 10 câu, 30 phút, 3 lượt, đạt 7 điểm",
-     "f": []
-    },
-    {
-     "id": "nam-lms-3194367",
-     "t": "[QUIZ] Bài 5.5. Định lý Py-ta-go",
-     "d": "2026-12-07",
-     "u": "https://lms.vinschool.edu.vn/courses/88431/assignments/3194367",
-     "sub": "Toán",
-     "n": "Chưa làm · LMS chưa ghi hạn · 30 phút/lượt, 3 lượt, đạt 7 điểm",
-     "f": []
     }
    ],
-   "extra": [],
    "exams": [
     {
      "id": "exam-nam-toan-thi-thu",
@@ -158,9 +136,33 @@
    "grades": [
     {
      "t": "[QUIZ] Bài 5.1: Tính góc",
-     "s": 7,
+     "s": 8.5,
      "m": 10,
-     "d": "2026-11-25",
+     "d": "2026-11-29",
+     "sub": "Toán",
+     "n": "LMS · làm lại, lần trước 7"
+    },
+    {
+     "t": "[QUIZ] Bài 5.2. Góc trong của đa giác",
+     "s": 10,
+     "m": 10,
+     "d": "2026-11-29",
+     "sub": "Toán",
+     "n": "LMS"
+    },
+    {
+     "t": "[QUIZ] Bài 5.3. Góc ngoài của đa giác",
+     "s": 10,
+     "m": 10,
+     "d": "2026-11-29",
+     "sub": "Toán",
+     "n": "LMS"
+    },
+    {
+     "t": "[QUIZ] Bài 4.3: Bất phương trình",
+     "s": 9,
+     "m": 10,
+     "d": "2026-11-29",
      "sub": "Toán",
      "n": "LMS"
     },
@@ -183,7 +185,7 @@
   {
    "key": "anh",
    "name": "Tiếng Anh",
-   "week": "Đã thi cuối HKI ngày 23/11. Điểm vào sổ học bạ HK1 (VinschoolOne): Unit Quiz 1 8,5 · Unit Quiz 2 6,0 · Progress check 1 8,1 · Unit Quiz 3 8,5. Các mini test trên LMS là bài luyện, KHÔNG vào sổ điểm – nhưng điểm Listening đang rất thấp (0–2/5), đây là kỹ năng cần luyện đều.",
+   "week": "Đã nộp dự án Unit 5 Environmental Awareness ngày 11/12, đang chờ chấm. Bài luyện ngữ pháp tháng 12 làm tốt: Tenses 16/18, Second Conditional 34/36, Relative Clause 10/11. Bài Đọc chỉ được 4/8, nên luyện thêm kỹ năng đọc.",
    "todo": [],
    "extra": [],
    "exams": [
@@ -196,6 +198,38 @@
     }
    ],
    "grades": [
+    {
+     "t": "Tenses Practice",
+     "s": 16,
+     "m": 18,
+     "d": "2026-12-28",
+     "sub": "Tiếng Anh",
+     "n": "LMS"
+    },
+    {
+     "t": "Second Conditional Practice",
+     "s": 34,
+     "m": 36,
+     "d": "2026-12-16",
+     "sub": "Tiếng Anh",
+     "n": "LMS"
+    },
+    {
+     "t": "Relative Clause Practice",
+     "s": 10,
+     "m": 11,
+     "d": "2026-12-14",
+     "sub": "Tiếng Anh",
+     "n": "LMS"
+    },
+    {
+     "t": "Reading Practice",
+     "s": 4,
+     "m": 8,
+     "d": "2026-12-14",
+     "sub": "Tiếng Anh",
+     "n": "LMS"
+    },
     {
      "t": "Unit 4.8 Project Challenge – Advertisement",
      "s": 5,
@@ -241,8 +275,30 @@
   {
    "key": "khtn",
    "name": "KHTN",
-   "week": "Tuần 30/11–04/12 học ôn tập cuối kì 1 trên lớp, cô Huệ hướng dẫn chi tiết trong tiết. Mang đủ Sách học sinh, Sách bài tập và Phiếu học tập học kì 1. Thi cuối kỳ thứ Sáu 04/12, tiết 3–4: chương 1, 2, 3 và chương 4 đến hết bài 4.2. Mang bút, thước, bút chì, compa, máy tính cầm tay, tẩy.",
+   "week": "Đã thi cuối kỳ 04/12; LMS chưa có điểm thi. Tuần 17 (7–11/12) học bài 4.3 Sự bài tiết ở người và 4.4 Giữ gìn thai nhi khỏe mạnh; 2 quiz trước tiết học của hai bài này chưa làm. LMS chưa có bài mới cho tuần 4–8/1.",
    "todo": [
+    {
+     "id": "nam-lms-2748408",
+     "t": "Quiz trước tiết học – C4.03 Sự bài tiết ở người",
+     "d": null,
+     "u": "https://lms.vinschool.edu.vn/courses/87368/assignments/2748408",
+     "sub": "KHTN",
+     "n": "Chưa làm · bài của tuần 17 (7–11/12) · LMS không ghi hạn",
+     "f": [],
+     "x": 1
+    },
+    {
+     "id": "nam-lms-2748654",
+     "t": "Quiz trước tiết học – C4.04 Giữ gìn thai nhi khỏe mạnh",
+     "d": null,
+     "u": "https://lms.vinschool.edu.vn/courses/87368/assignments/2748654",
+     "sub": "KHTN",
+     "n": "Chưa làm · bài của tuần 17 (7–11/12) · LMS không ghi hạn",
+     "f": [],
+     "x": 1
+    }
+   ],
+   "extra": [
     {
      "id": "nam-khtn-du-an-chuong-3",
      "t": "Dự án chương 3 (video) theo nhóm – làm thí nghiệm sản phẩm và nộp đúng hạn",
@@ -257,7 +313,6 @@
      ]
     }
    ],
-   "extra": [],
    "exams": [
     {
      "id": "exam-nam-khtn-cuoi-hki",
@@ -268,6 +323,22 @@
     }
    ],
    "grades": [
+    {
+     "t": "Quiz trước tiết học – C4.02",
+     "s": 8,
+     "m": 10,
+     "d": "2026-11-30",
+     "sub": "KHTN",
+     "n": "LMS"
+    },
+    {
+     "t": "Quiz trước tiết học – C4.01",
+     "s": 6,
+     "m": 10,
+     "d": "2026-11-30",
+     "sub": "KHTN",
+     "n": "LMS · làm lại"
+    },
     {
      "t": "Quiz trước tiết học – C4.01",
      "s": 6,
@@ -339,8 +410,85 @@
   {
    "key": "khac",
    "name": "Môn khác",
-   "week": "Địa lí đã xong: bài luận cuối HK1 được 8/10, quiz hệ số 1 lần 2 được 10/10. CÒN NỢ: bài luận cuối HKI môn Lịch sử (quá hạn 27/11, LMS vẫn cho nộp) và quiz Dân tộc Khmer môn Việt Nam học. Ngữ văn thi thứ Ba 01/12. Tin học: dự án cuối kỳ làm trên lớp đến 04/12.",
+   "week": "Tuần 4–8/1: chuẩn bị Lịch sử Bài 11 và Ngữ văn tuần 19 (quiz, báo cáo sản phẩm đọc chương 7). Còn nợ: bài văn nghị luận về lối sống ảo, phiếu Ngữ văn tuần 17, 2 bài Địa lí Bài 5 và quiz Dân tộc Khmer (quá hạn 13/11). Bài luận Lịch sử đã nộp và được 7,1/10.",
    "todo": [
+    {
+     "id": "nam-ls-bai-11",
+     "t": "Lịch sử Bài 11: đọc Kiến thức cơ bản và trả lời câu hỏi trước tiết học trên LMS",
+     "d": "2027-01-04",
+     "u": "https://lms.vinschool.edu.vn/courses/57207/discussion_topics/736094",
+     "sub": "Lịch sử",
+     "n": "Lịch sử · Chuẩn bị cho tuần 4–8/1 · LMS không ghi hạn",
+     "f": []
+    },
+    {
+     "id": "nam-lms-3215350",
+     "t": "Ngữ văn: Quiz tự học Tuần 19",
+     "d": "2027-01-04",
+     "u": "https://lms.vinschool.edu.vn/courses/88863/assignments/3215350",
+     "sub": "Ngữ văn",
+     "n": "Chuẩn bị cho tuần 4–8/1 · LMS không ghi hạn",
+     "f": []
+    },
+    {
+     "id": "nam-lms-3215351",
+     "t": "Ngữ văn: Nộp báo cáo sản phẩm đọc chương 7",
+     "d": "2027-01-04",
+     "u": "https://lms.vinschool.edu.vn/courses/88863/assignments/3215351",
+     "sub": "Ngữ văn",
+     "n": "Chuẩn bị cho tuần 4–8/1 · LMS không ghi hạn",
+     "f": []
+    },
+    {
+     "id": "nam-lms-3215349",
+     "t": "Ngữ văn: Nộp bài văn nghị luận phê phán lối sống ảo của một bộ phận giới trẻ",
+     "d": null,
+     "u": "https://lms.vinschool.edu.vn/courses/88863/assignments/3215349",
+     "sub": "Ngữ văn",
+     "n": "Chưa nộp · bài của tuần 18 (14–18/12) · LMS không ghi hạn",
+     "f": [],
+     "x": 1
+    },
+    {
+     "id": "nam-lms-3209160",
+     "t": "Ngữ văn: PBT Tuần 17 – đoạn văn 8–10 câu về ông Giuốc-đanh; phân biệt câu hỏi tu từ và câu hỏi thường",
+     "d": null,
+     "u": "https://lms.vinschool.edu.vn/courses/88863/assignments/3209160",
+     "sub": "Ngữ văn",
+     "n": "Chưa nộp · bài của tuần 17 (7–11/12) · LMS không ghi hạn",
+     "f": [],
+     "x": 1
+    },
+    {
+     "id": "nam-lms-3210407",
+     "t": "Địa lí: Quiz Bài 5 Thủy văn Việt Nam (Tiết 1)",
+     "d": null,
+     "u": "https://lms.vinschool.edu.vn/courses/87796/assignments/3210407",
+     "sub": "Địa lý",
+     "n": "Chưa làm · 20 phút · LMS không ghi hạn",
+     "f": [],
+     "x": 1
+    },
+    {
+     "id": "nam-lms-3216333",
+     "t": "Địa lí: Bài tập Bài 5 Thủy văn Việt Nam (Tiết 2) – trả lời ít nhất 1 trong 3 câu",
+     "d": null,
+     "u": "https://lms.vinschool.edu.vn/courses/87796/assignments/3216333",
+     "sub": "Địa lý",
+     "n": "Chưa nộp · LMS không ghi hạn",
+     "f": [],
+     "x": 1
+    },
+    {
+     "id": "nam-lms-2744066",
+     "t": "Việt Nam học: Quiz tự học Dân tộc Khmer",
+     "d": null,
+     "u": "https://lms.vinschool.edu.vn/courses/86970/assignments/2744066",
+     "sub": "Việt Nam học",
+     "n": "Chưa làm · quá hạn 13/11",
+     "f": [],
+     "x": 1
+    },
     {
      "id": "nam-phu-huynh-khao-sat-he-nang-cao",
      "t": "Phụ huynh: khảo sát Đăng ký chuyển hệ nâng cao năm học 2027–2028",
@@ -350,7 +498,18 @@
      "n": "Thông báo trên VinschoolOne ngày 13/11 (mục Thông báo). Phụ huynh tự trả lời trong app."
     }
    ],
-   "extra": [],
+   "extra": [
+    {
+     "id": "nam-lms-3193869",
+     "t": "Ngữ văn: Nộp sản phẩm đọc chương 5",
+     "d": null,
+     "u": "https://lms.vinschool.edu.vn/courses/88863/assignments/3193869",
+     "sub": "Ngữ văn",
+     "n": "LMS ghi chưa nộp · con xác nhận lại với cô nếu đã nộp trên lớp",
+     "f": [],
+     "x": 1
+    }
+   ],
    "exams": [
     {
      "id": "exam-nam-tin-hoc-du-an-cuoi-hki",
@@ -383,6 +542,70 @@
    ],
    "grades": [
     {
+     "t": "Kiểm tra cuối HKI",
+     "s": 10,
+     "m": 10,
+     "d": "2026-12-16",
+     "sub": "Âm nhạc",
+     "n": "LMS"
+    },
+    {
+     "t": "Quiz trước tiết học Tuần 18",
+     "s": 10,
+     "m": 10,
+     "d": "2026-12-14",
+     "sub": "Ngữ văn",
+     "n": "LMS"
+    },
+    {
+     "t": "HKI – Hệ số 1 – Cột 3",
+     "s": 9.5,
+     "m": 10,
+     "d": "2026-12-13",
+     "sub": "Tin học",
+     "n": "LMS · trước đó ghi 8,5"
+    },
+    {
+     "t": "Quiz tự học Tuần 17",
+     "s": 9.5,
+     "m": 10,
+     "d": "2026-12-07",
+     "sub": "Ngữ văn",
+     "n": "LMS"
+    },
+    {
+     "t": "Bài luận cuối HKI",
+     "s": 7.1,
+     "m": 10,
+     "d": "2026-12-06",
+     "sub": "Lịch sử",
+     "n": "Cô Nhi (17/24): câu hỏi và luận đề đạt tối đa. Cần thêm nguồn sơ cấp, không xếp SGK là nguồn sơ cấp, so sánh hai nguồn, ghi mốc thời gian và có câu hỏi mở ở kết luận."
+    },
+    {
+     "t": "Kiểm tra cuối chủ đề 2",
+     "s": 10,
+     "m": 10,
+     "d": "2026-12-05",
+     "sub": "GD địa phương",
+     "n": "LMS"
+    },
+    {
+     "t": "Kiểm tra cuối chủ đề 1",
+     "s": 10,
+     "m": 10,
+     "d": "2026-12-05",
+     "sub": "GD địa phương",
+     "n": "LMS"
+    },
+    {
+     "t": "Quiz tự học Tuần 15",
+     "s": 10,
+     "m": 10,
+     "d": "2026-11-30",
+     "sub": "Ngữ văn",
+     "n": "LMS"
+    },
+    {
      "t": "Địa lí – Bài đánh giá cuối HK1",
      "s": 8,
      "m": 10,
@@ -405,14 +628,6 @@
      "d": "2026-11-22",
      "sub": "Tin học",
      "n": "Cô Nhi: \"Bài làm chưa đạt yêu cầu\"."
-    },
-    {
-     "t": "[HKI - HS1 - CỘT 3]",
-     "s": 8.5,
-     "m": 10,
-     "d": "2026-11-18",
-     "sub": "Tin học",
-     "n": "LMS"
     },
     {
      "t": "Quiz tự học Tuần 14",
