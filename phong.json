@@ -1,41 +1,272 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2027-01-02",
   "banner": {
-    "title": "Lịch kiểm tra cuối HK I – Lớp 4",
-    "items": []
+    "title": "Kiểm tra và hạn nộp sắp tới",
+    "items": [
+      {
+        "sub": "ESL – Kiểm tra Unit 5 (Our Brains)",
+        "time": "LMS chưa ghi ngày",
+        "k": "esl"
+      },
+      {
+        "sub": "Mĩ thuật – nộp bài Thực hành",
+        "time": "23:59 Chủ nhật 10/01",
+        "d": "2027-01-10",
+        "k": "khac"
+      }
+    ]
   },
   "subjects": [
     {
-      "key": "esl",
-      "name": "ESL",
-      "week": "",
-      "todo": [],
-      "extra": [],
-      "exams": [],
-      "grades": []
-    },
-    {
       "key": "math",
       "name": "Math",
-      "week": "",
-      "todo": [],
-      "extra": [],
+      "week": "Nội dung tuần học 04–08/01: Unit 12 – Data (thu thập, đọc và biểu diễn dữ liệu). Cần xem trước từ vựng tiếng Anh của Unit 12, và làm nốt phiếu Units 4 & 8 (Averages – mean/median/mode và Probability) vì Unit 12 dùng lại ngay phần này.",
+      "todo": [
+        {
+          "id": "phong-math-9473718",
+          "t": "Phiếu Units 4 & 8 Practice – Averages và Probability",
+          "d": "2027-01-02",
+          "u": "https://lms.vinschool.edu.vn/courses/73563/modules/items/9473718",
+          "sub": "Math",
+          "n": "Bài tồn tuần 18 · nền cho Unit 12 Data · làm trước rồi đối chiếu đáp án",
+          "f": [
+            {
+              "l": "Marking Key",
+              "u": "https://lms.vinschool.edu.vn/courses/73563/modules/items/9473717"
+            }
+          ]
+        },
+        {
+          "id": "phong-math-9504829",
+          "t": "Đọc trước từ vựng Unit 12 – Picture Dictionary (Data)",
+          "d": "2027-01-03",
+          "u": "https://lms.vinschool.edu.vn/courses/73563/modules/items/9504829",
+          "sub": "Math",
+          "n": "Đọc trước khi vào bài · hỏi lại con nghĩa từng từ tiếng Anh",
+          "f": []
+        },
+        {
+          "id": "phong-math-7501732",
+          "t": "Xem slide Unit 12 Data Review",
+          "d": "2027-01-07",
+          "u": "https://lms.vinschool.edu.vn/courses/73563/modules/items/7501732",
+          "sub": "Math",
+          "n": "Xem trước nội dung cô sẽ dạy",
+          "f": []
+        }
+      ],
+      "extra": [
+        {
+          "id": "phong-math-9473716",
+          "t": "Poster Averages and Likelihood – ôn lại mean, median, mode",
+          "d": null,
+          "u": "https://lms.vinschool.edu.vn/courses/73563/modules/items/9473716",
+          "sub": "Math"
+        },
+        {
+          "id": "phong-math-7501780",
+          "t": "Probability fractions – tài liệu tự học",
+          "d": null,
+          "u": "https://lms.vinschool.edu.vn/courses/73563/modules/items/7501780",
+          "sub": "Math"
+        },
+        {
+          "id": "phong-math-9467955",
+          "t": "Đáp án Workbook Units 1–8",
+          "d": null,
+          "u": "https://lms.vinschool.edu.vn/courses/73563/modules/items/9467955",
+          "sub": "Math"
+        }
+      ],
       "exams": [],
       "grades": []
     },
     {
       "key": "sci",
       "name": "Science",
-      "week": "",
-      "todo": [],
-      "extra": [],
+      "week": "Nội dung tuần học 04–08/01: Unit 4.2 – Balanced diet (chế độ ăn cân bằng). Trước đó cần hoàn thành nốt Unit 4.1 – The digestive system của tuần 18 (slide bài giảng và bài tập vẫn chưa xong trên LMS).",
+      "todo": [
+        {
+          "id": "phong-sci-7939900",
+          "t": "Slide bài giảng Unit 4.1 – The digestive system",
+          "d": "2027-01-02",
+          "u": "https://lms.vinschool.edu.vn/courses/73566/modules/items/7939900",
+          "sub": "Science",
+          "n": "Bài tồn tuần 18 · học trước khi sang Unit 4.2",
+          "f": []
+        },
+        {
+          "id": "phong-sci-7939902",
+          "t": "Bài tập Unit 4.1 – The digestive system",
+          "d": "2027-01-03",
+          "u": "https://lms.vinschool.edu.vn/courses/73566/modules/items/7939902",
+          "sub": "Science",
+          "n": "Bài tồn tuần 18 · làm sau khi xem slide",
+          "f": []
+        },
+        {
+          "id": "phong-sci-7939898",
+          "t": "Đọc trước Words of the week – Unit 4.2 Balanced diet",
+          "d": "2027-01-03",
+          "u": "https://lms.vinschool.edu.vn/courses/73566/modules/items/7939898",
+          "sub": "Science",
+          "n": "Từ vựng của bài tuần tới",
+          "f": []
+        },
+        {
+          "id": "phong-sci-7939897",
+          "t": "Xem trước slide bài giảng Unit 4.2 – Balanced diet",
+          "d": "2027-01-04",
+          "u": "https://lms.vinschool.edu.vn/courses/73566/modules/items/7939897",
+          "sub": "Science",
+          "n": "Xem trước nội dung cô sẽ dạy",
+          "f": []
+        },
+        {
+          "id": "phong-sci-631009",
+          "t": "Bài tập bắt buộc – Food wheel (liveworksheet)",
+          "d": "2027-01-06",
+          "u": "https://lms.vinschool.edu.vn/courses/73566/discussion_topics/631009",
+          "sub": "Science",
+          "n": "Bắt buộc · làm trên liveworksheet rồi gửi bài qua email cho cô · LMS ghi nhận con chưa nộp",
+          "f": [
+            {
+              "l": "Liveworksheet Food wheel",
+              "u": "https://www.liveworksheets.com/zm3282736md"
+            }
+          ]
+        }
+      ],
+      "extra": [
+        {
+          "id": "phong-sci-7939903",
+          "t": "Self-study Unit 4.1 – The digestive system",
+          "d": null,
+          "u": "https://lms.vinschool.edu.vn/courses/73566/modules/items/7939903",
+          "sub": "Science"
+        },
+        {
+          "id": "phong-sci-7939901",
+          "t": "Words of the week – Unit 4.1",
+          "d": null,
+          "u": "https://lms.vinschool.edu.vn/courses/73566/modules/items/7939901",
+          "sub": "Science"
+        }
+      ],
       "exams": [],
+      "grades": []
+    },
+    {
+      "key": "esl",
+      "name": "ESL",
+      "week": "Nội dung tuần học 04–08/01: Unit 6 – Great Stories (thể loại truyện – genres, liên từ – connectives) và ôn Unit 5 – Our Brains để kiểm tra. Cô đã đăng hẳn một module ghi rõ Review for Test, nên phần cần kiểm tra kỹ nhất là từ vựng về não và phản ứng cơ thể, Tag questions và Zero conditional.",
+      "todo": [
+        {
+          "id": "phong-esl-9324879",
+          "t": "Ôn Zero Conditional",
+          "d": "2027-01-04",
+          "u": "https://lms.vinschool.edu.vn/courses/73561/modules/items/9324879",
+          "sub": "ESL",
+          "n": "Ôn kiểm tra Unit 5 · LMS ghi nhận mục này chưa hoàn thành",
+          "f": []
+        },
+        {
+          "id": "phong-esl-9325113",
+          "t": "Ôn Tag Questions",
+          "d": "2027-01-04",
+          "u": "https://lms.vinschool.edu.vn/courses/73561/modules/items/9325113",
+          "sub": "ESL",
+          "n": "Ôn kiểm tra Unit 5 · LMS ghi nhận mục này chưa hoàn thành",
+          "f": []
+        },
+        {
+          "id": "phong-esl-9504648",
+          "t": "Slide Unit 5 Review – Our Brains",
+          "d": "2027-01-05",
+          "u": "https://lms.vinschool.edu.vn/courses/73561/modules/items/9504648",
+          "sub": "ESL",
+          "n": "Ôn kiểm tra Unit 5 · xem trước khi làm phiếu",
+          "f": [
+            {
+              "l": "Our Brains – Unit 5 Review (PDF)",
+              "u": "https://lms.vinschool.edu.vn/courses/73561/modules/items/9504645"
+            }
+          ]
+        },
+        {
+          "id": "phong-esl-9504650",
+          "t": "Phiếu Unit 5 Review Worksheet",
+          "d": "2027-01-05",
+          "u": "https://lms.vinschool.edu.vn/courses/73561/modules/items/9504650",
+          "sub": "ESL",
+          "n": "Ôn kiểm tra Unit 5 · làm sau khi xem slide",
+          "f": []
+        },
+        {
+          "id": "phong-esl-9504762",
+          "t": "Đọc trước từ vựng Unit 6 – Picture Dictionary (Great Stories)",
+          "d": "2027-01-07",
+          "u": "https://lms.vinschool.edu.vn/courses/73561/modules/items/9504762",
+          "sub": "ESL",
+          "n": "Bài mới tuần tới · đọc trước khi vào lớp",
+          "f": []
+        },
+        {
+          "id": "phong-esl-7503386",
+          "t": "Genres – các thể loại truyện",
+          "d": "2027-01-07",
+          "u": "https://lms.vinschool.edu.vn/courses/73561/modules/items/7503386",
+          "sub": "ESL",
+          "n": "Bài mới tuần tới · LMS ghi nhận chưa hoàn thành",
+          "f": []
+        },
+        {
+          "id": "phong-esl-7503385",
+          "t": "Bài tập Unit 6 – Aboriginal Story và phiếu bài tập",
+          "d": "2027-01-08",
+          "u": "https://lms.vinschool.edu.vn/courses/73561/modules/items/7503385",
+          "sub": "ESL",
+          "n": "Đọc truyện rồi làm phiếu · cả hai mục đều chưa hoàn thành",
+          "f": [
+            {
+              "l": "Aboriginal worksheet",
+              "u": "https://lms.vinschool.edu.vn/courses/73561/modules/items/7503384"
+            }
+          ]
+        }
+      ],
+      "extra": [
+        {
+          "id": "phong-esl-7503387",
+          "t": "Trò chơi ngữ pháp – Connectives",
+          "d": null,
+          "u": "https://lms.vinschool.edu.vn/api/v1/courses/73561/module_item_redirect/7503387",
+          "sub": "ESL"
+        },
+        {
+          "id": "phong-esl-9167831",
+          "t": "Đáp án ESL Workbook Units 1–3",
+          "d": null,
+          "u": "https://lms.vinschool.edu.vn/courses/73561/modules/items/9167831",
+          "sub": "ESL"
+        }
+      ],
+      "exams": [
+        {
+          "id": "phong-esl-test-u5",
+          "t": "Kiểm tra ESL Unit 5 – Our Brains (LMS chưa ghi ngày)",
+          "d": null,
+          "u": "https://lms.vinschool.edu.vn/courses/73561/modules/items/9504650",
+          "sub": "ESL",
+          "x": 1
+        }
+      ],
       "grades": []
     },
     {
       "key": "van",
       "name": "Ngữ văn",
-      "week": "",
+      "week": "Nội dung tuần học 04–08/01: LMS chưa đăng nội dung tuần tới, mới có đến Tuần 17 (14/12–18/12). Sẽ cập nhật ngay khi cô đăng bài.",
       "todo": [],
       "extra": [],
       "exams": [],
@@ -44,9 +275,45 @@
     {
       "key": "khac",
       "name": "Môn khác",
-      "week": "",
-      "todo": [],
-      "extra": [],
+      "week": "Nội dung tuần học 04–08/01: Mĩ thuật nộp bài Thực hành vẽ tranh phong cảnh, hạn 23:59 Chủ nhật 10/01. ICT vẫn còn dự án cuối Unit 3 – Data Collection and Analysis chưa nộp. Âm nhạc, Công nghệ, Giáo dục thể chất, Giáo dục kỹ năng phẩm chất, Global Perspectives, Lịch sử và Địa lý chưa có nội dung mới.",
+      "todo": [
+        {
+          "id": "phong-mt-2665314",
+          "t": "Mĩ thuật – vẽ tranh phong cảnh (bài Thực hành)",
+          "d": "2027-01-09",
+          "u": "https://lms.vinschool.edu.vn/courses/73239/assignments/2665314",
+          "sub": "Mĩ thuật",
+          "n": "Hạn 23:59 Chủ nhật 10/01 · tiêu chí 3Đ: đúng nội dung, đều màu, đa dạng chất liệu · chụp ảnh đặt tên Tên học sinh_Tên bài học rồi nộp trên LMS",
+          "f": []
+        },
+        {
+          "id": "phong-ict-2557619",
+          "t": "ICT – Dự án cuối Unit 3: Data Collection and Analysis",
+          "d": "2027-01-09",
+          "u": "https://lms.vinschool.edu.vn/courses/73092/assignments/2557619",
+          "sub": "ICT",
+          "n": "Bài tồn tuần 17–18 · LMS ghi nhận chưa nộp",
+          "f": [
+            {
+              "l": "Form nộp bài Unit 3 Project",
+              "u": "https://forms.gle/iJLQEeyvGXT9oF998"
+            },
+            {
+              "l": "Project Result Template",
+              "u": "https://lms.vinschool.edu.vn/api/v1/courses/73092/module_item_redirect/7498024"
+            }
+          ]
+        }
+      ],
+      "extra": [
+        {
+          "id": "phong-ict-7498022",
+          "t": "Slide ICT Grade 4 Week 17 & 18",
+          "d": null,
+          "u": "https://lms.vinschool.edu.vn/api/v1/courses/73092/module_item_redirect/7498022",
+          "sub": "ICT"
+        }
+      ],
       "exams": [],
       "grades": []
     }
