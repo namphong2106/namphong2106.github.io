@@ -26,7 +26,12 @@
           "u": "https://lms.vinschool.edu.vn/courses/88431/modules/items/9517127",
           "sub": "Toán",
           "n": "Làm sau khi đọc hướng dẫn tự học",
-          "f": []
+          "f": [
+            {
+              "l": "Lý thuyết: Hướng dẫn tự học Bài 7.4",
+              "u": "https://lms.vinschool.edu.vn/courses/88431/modules/items/9517126"
+            }
+          ]
         },
         {
           "id": "nam-toan-9517128",
@@ -35,7 +40,12 @@
           "u": "https://lms.vinschool.edu.vn/courses/88431/modules/items/9517128",
           "sub": "Toán",
           "n": "Tải file .docx, làm ra vở",
-          "f": []
+          "f": [
+            {
+              "l": "Lý thuyết: Hướng dẫn tự học Bài 7.4",
+              "u": "https://lms.vinschool.edu.vn/courses/88431/modules/items/9517126"
+            }
+          ]
         },
         {
           "id": "nam-toan-9517130",
@@ -53,7 +63,12 @@
           "u": "https://lms.vinschool.edu.vn/courses/88431/modules/items/9517132",
           "sub": "Toán",
           "n": "Làm sau khi đọc hướng dẫn tự học",
-          "f": []
+          "f": [
+            {
+              "l": "Lý thuyết: Hướng dẫn tự học Bài 7.5",
+              "u": "https://lms.vinschool.edu.vn/courses/88431/modules/items/9517130"
+            }
+          ]
         },
         {
           "id": "nam-toan-9517131",
@@ -62,7 +77,12 @@
           "u": "https://lms.vinschool.edu.vn/courses/88431/modules/items/9517131",
           "sub": "Toán",
           "n": "Tải file, làm ra vở",
-          "f": []
+          "f": [
+            {
+              "l": "Lý thuyết: Hướng dẫn tự học Bài 7.5",
+              "u": "https://lms.vinschool.edu.vn/courses/88431/modules/items/9517130"
+            }
+          ]
         }
       ],
       "extra": [],
@@ -90,7 +110,12 @@
           "u": "https://lms.vinschool.edu.vn/courses/87505/modules/items/9519518",
           "sub": "Tiếng Anh",
           "n": "Quiz trên LMS",
-          "f": []
+          "f": [
+            {
+              "l": "Lý thuyết: Unit 5 (future passive)",
+              "u": "https://lms.vinschool.edu.vn/courses/87505/modules/items/9519516"
+            }
+          ]
         },
         {
           "id": "nam-anh-9519519",
@@ -99,7 +124,12 @@
           "u": "https://lms.vinschool.edu.vn/courses/87505/modules/items/9519519",
           "sub": "Tiếng Anh",
           "n": "Quiz trên LMS",
-          "f": []
+          "f": [
+            {
+              "l": "Lý thuyết: Unit 5 (connectives)",
+              "u": "https://lms.vinschool.edu.vn/courses/87505/modules/items/9519516"
+            }
+          ]
         },
         {
           "id": "nam-anh-9519520",
@@ -108,7 +138,12 @@
           "u": "https://lms.vinschool.edu.vn/courses/87505/modules/items/9519520",
           "sub": "Tiếng Anh",
           "n": "Quiz trên LMS",
-          "f": []
+          "f": [
+            {
+              "l": "Lý thuyết: Unit 5 (past modals)",
+              "u": "https://lms.vinschool.edu.vn/courses/87505/modules/items/9519516"
+            }
+          ]
         },
         {
           "id": "nam-anh-9519523",
@@ -126,7 +161,12 @@
           "u": "https://lms.vinschool.edu.vn/courses/87505/modules/items/9519522",
           "sub": "Tiếng Anh",
           "n": "Viết bài trả lời trong phần thảo luận trên LMS",
-          "f": []
+          "f": [
+            {
+              "l": "Lý thuyết: Grammar guide – Pronouns",
+              "u": "https://lms.vinschool.edu.vn/courses/87505/modules/items/9519523"
+            }
+          ]
         }
       ],
       "extra": [
@@ -171,7 +211,12 @@
           "u": "https://lms.vinschool.edu.vn/courses/88863/modules/items/9481584",
           "sub": "Ngữ văn",
           "n": "Bắt buộc nộp · LMS ghi nhận chưa làm · làm sau khi đọc hướng dẫn tự học",
-          "f": []
+          "f": [
+            {
+              "l": "Lý thuyết: Hướng dẫn tự học Tuần 19",
+              "u": "https://lms.vinschool.edu.vn/courses/88863/modules/items/9481583"
+            }
+          ]
         },
         {
           "id": "nam-van-3215351",

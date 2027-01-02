@@ -33,6 +33,14 @@
             {
               "l": "Marking Key",
               "u": "https://lms.vinschool.edu.vn/courses/73563/modules/items/9473717"
+            },
+            {
+              "l": "Lý thuyết: Averages and Likelihood",
+              "u": "https://lms.vinschool.edu.vn/courses/73563/modules/items/9473716"
+            },
+            {
+              "l": "Lý thuyết: Probability fractions",
+              "u": "https://lms.vinschool.edu.vn/courses/73563/modules/items/7501780"
             }
           ]
         },
@@ -102,7 +110,12 @@
           "u": "https://lms.vinschool.edu.vn/courses/73566/modules/items/7939902",
           "sub": "Science",
           "n": "Bài tồn tuần 18 · làm sau khi xem slide",
-          "f": []
+          "f": [
+            {
+              "l": "Lý thuyết: Slide bài giảng Unit 4.1",
+              "u": "https://lms.vinschool.edu.vn/courses/73566/modules/items/7939900"
+            }
+          ]
         },
         {
           "id": "phong-sci-7939898",
@@ -133,6 +146,14 @@
             {
               "l": "Liveworksheet Food wheel",
               "u": "https://www.liveworksheets.com/zm3282736md"
+            },
+            {
+              "l": "Lý thuyết: Slide bài giảng Unit 4.2",
+              "u": "https://lms.vinschool.edu.vn/courses/73566/modules/items/7939897"
+            },
+            {
+              "l": "Từ vựng: Words of the week Unit 4.2",
+              "u": "https://lms.vinschool.edu.vn/courses/73566/modules/items/7939898"
             }
           ]
         }
@@ -200,7 +221,16 @@
           "u": "https://lms.vinschool.edu.vn/courses/73561/modules/items/9504650",
           "sub": "ESL",
           "n": "Ôn kiểm tra Unit 5 · làm sau khi xem slide",
-          "f": []
+          "f": [
+            {
+              "l": "Lý thuyết: Slide Unit 5 Review",
+              "u": "https://lms.vinschool.edu.vn/courses/73561/modules/items/9504648"
+            },
+            {
+              "l": "Lý thuyết: Our Brains – Unit 5 Review",
+              "u": "https://lms.vinschool.edu.vn/courses/73561/modules/items/9504645"
+            }
+          ]
         },
         {
           "id": "phong-esl-9504762",
@@ -231,6 +261,10 @@
             {
               "l": "Aboriginal worksheet",
               "u": "https://lms.vinschool.edu.vn/courses/73561/modules/items/7503384"
+            },
+            {
+              "l": "Từ vựng: Picture Dictionary Unit 6",
+              "u": "https://lms.vinschool.edu.vn/courses/73561/modules/items/9504762"
             }
           ]
         }
